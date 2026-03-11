@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>About | Mehar Nisha</title>
+    <link rel="stylesheet" href="portcss.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Mehar Nisha</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1 id="aboutTitle">About Me</h1>
+
+        <p id="aboutText">
+            I am a motivated and enthusiastic IT graduate with a strong foundation in web development technologies,
+            including HTML, CSS, PHP, and MySQL. I am passionate about designing and developing user-friendly,
+            responsive, and efficient web applications that provide real-world solutions.
+
+            <span id="moreText" style="display:none;">
+            With a keen interest in front-end and back-end development, I continuously work to improve my technical
+            skills and stay updated with modern industry trends. During my academic journey, I successfully completed
+            a major project titled Digital Maintenance Blood and Organ Management System using PHP and MySQL.
+
+            This project was developed to manage donor details, blood availability, organ requests, and administrative
+            records in a systematic and secure manner. Through this project, I gained practical experience in database
+            design, server-side scripting, form validation, and integrating front-end interfaces with back-end logic.
+
+            I have also completed certification in HTML and CSS and aim to become a full-stack developer in the future.
+            </span>
+        </p>
+
+        <button onclick="toggleText()" id="readBtn">Read More</button>
+
+    </section>
+
+    <footer>
+        2026 Mehar Nisha
+    </footer>
+
+    <script>
+        // Welcome message
+        window.onload = function () {
+            alert("Welcome to Mehar Nisha's About Page");
+        };
+
+        // Change title color
+        document.getElementById("aboutTitle").style.color = "darkblue";
+
+        // Read More / Read Less function
+        function toggleText() {
+            var moreText = document.getElementById("moreText");
+            var btn = document.getElementById("readBtn");
+
+            if (moreText.style.display === "none") {
+                moreText.style.display = "inline";
+                btn.innerHTML = "Read Less";
+            } else {
+                moreText.style.display = "none";
+                btn.innerHTML = "Read More";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

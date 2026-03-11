@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Skills | Mehar Nisha</title>
+    <link rel="stylesheet" href="portcss.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Mehar Nisha</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1>My Skills</h1>
+
+        <div class="skill" onclick="showSkill('java')">Java</div>
+        <div class="skill" onclick="showSkill('html')">HTML</div>
+        <div class="skill" onclick="showSkill('css')">CSS</div>
+        <div class="skill" onclick="showSkill('php')">PHP</div>
+        <div class="skill" onclick="showSkill('mysql')">MySQL</div>
+        <div class="skill" onclick="showSkill('c')">C Programming</div>
+
+        <!-- Content -->
+        <div id="java" class="content">
+            <h1>JAVA</h1>
+            <p>Java is a powerful object-oriented programming language used for building applications, web systems, and enterprise software.</p>
+        </div>
+
+        <div id="html" class="content">
+            <h1>HTML</h1>
+            <p>HTML is used to create the structure of web pages using elements like headings, forms, tables, and links.</p>
+        </div>
+
+        <div id="css" class="content">
+            <h1>CSS</h1>
+            <p>CSS is used to style and design websites. It controls layout, colors, fonts, spacing, and responsive design.</p>
+        </div>
+
+        <div id="php" class="content">
+            <h1>PHP</h1>
+            <p>PHP is a server-side scripting language used to create dynamic websites and connect with databases.</p>
+        </div>
+
+        <div id="mysql" class="content">
+            <h1>MYSQL</h1>
+            <p>MySQL is a database management system used to store, manage, and retrieve data efficiently.</p>
+        </div>
+
+        <div id="c" class="content">
+            <h1>C PROGRAMMING</h1>
+            <p>C programming is a foundational language used for system programming and understanding core programming concepts.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Mehar Nisha
+    </footer>
+
+    <script>
+        // Hide all content first
+        var contents = document.querySelectorAll(".content");
+        contents.forEach(function(content) {
+            content.style.display = "none";
+        });
+
+        // Function to show selected skill
+        function showSkill(skillId) {
+            contents.forEach(function(content) {
+                content.style.display = "none";
+            });
+
+            document.getElementById(skillId).style.display = "block";
+        }
+    </script>
+
+</body>
+
+</html>

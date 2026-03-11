@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Projects | Mehar Nisha</title>
+    <link rel="stylesheet" href="portcss.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Mehar Nisha</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1>My Projects</h1>
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <h3>Library Management System (PHP & MySQL)</h3>
+
+            <button onclick="toggleProject('p1')">View Details</button>
+
+            <div id="p1" class="project-content">
+                <p>
+                    The Library Management System is a web-based application developed using PHP and MySQL 
+                    to automate and manage library operations efficiently.
+                </p>
+
+                <ul>
+                    <li><b>Technologies Used</b></li>
+                    <li>Frontend: HTML, CSS</li>
+                    <li>Backend: PHP</li>
+                    <li>Database: MySQL</li>
+                    <li>Server: XAMPP</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <h3>Digital Maintenance Blood & Organ Management System</h3>
+
+            <button onclick="toggleProject('p2')">View Details</button>
+
+            <div id="p2" class="project-content">
+                <p>
+                    A web-based system that helps hospitals and blood banks manage donor 
+                    information, blood stock, organ availability, and patient requests digitally.
+                </p>
+
+                <ul>
+                    <li><b>Technologies Used</b></li>
+                    <li>Frontend: HTML, CSS, Bootstrap</li>
+                    <li>JavaScript & jQuery</li>
+                    <li>Backend: PHP</li>
+                    <li>Database: MySQL</li>
+                    <li>Server: XAMPP / Apache</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        2026 Mehar Nisha
+    </footer>
+
+    <script>
+        // Hide project details initially
+        var projects = document.querySelectorAll(".project-content");
+        projects.forEach(function(p){
+            p.style.display = "none";
+        });
+
+        // Function to show / hide project details
+        function toggleProject(id){
+            var project = document.getElementById(id);
+
+            if(project.style.display === "none"){
+                project.style.display = "block";
+            }else{
+                project.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
